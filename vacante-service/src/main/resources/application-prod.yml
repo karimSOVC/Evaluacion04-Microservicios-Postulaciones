@@ -9,7 +9,8 @@ spring:
     password: ${DB_PASSWORD:}
   jpa:
     hibernate:
-      ddl-auto: validate
+      # crea o actualiza las tablas al arrancar (la base de Railway empieza vacia)
+      ddl-auto: update
     show-sql: false
 
 eureka:
