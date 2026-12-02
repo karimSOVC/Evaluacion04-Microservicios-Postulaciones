@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- Este pom solo agrupa los 3 microservicios para abrirlos juntos en IntelliJ.
+         Cada servicio sigue siendo un proyecto independiente con su propio pom.xml. -->
+    <groupId>com.tecsup</groupId>
+    <artifactId>microservicios-postulaciones</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>eureka-server</module>
+        <module>api-gateway</module>
+        <module>empresa-service</module>
+        <module>vacante-service</module>
+        <module>postulacion-service</module>
+    </modules>
+</project>
