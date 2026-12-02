@@ -78,6 +78,6 @@ Prueba: detener `vacante-service` en IntelliJ y ejecutar `GET http://localhost:8
 | Valor | dev | prod |
 |---|---|---|
 | Puerto | 8081 / 8082 / 8083 | 9091 / 9092 / 9093 |
-| Servidor MySQL | `localhost` | `servidor` |
-| `ddl-auto` | `update` | `validate` |
+| Servidor MySQL | `localhost` | MySQL de Railway (variables `DB_URL`, `DB_USER`, `DB_PASSWORD`) |
+| `ddl-auto` | `update` | `update` (en Railway crea las tablas al arrancar) |
 | `show-sql` | `true` | `false` |
